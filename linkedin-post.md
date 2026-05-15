@@ -1,111 +1,75 @@
-# 📋 LINKEDIN POST — SINGLE IMAGE VERSION (REVISED)
+# 📋 LINKEDIN POST — FINAL (Anthropic = villain, filter = the story)
 
-You have ~2.5K followers. Research is clear: **single-image posts beat carousels for accounts under 5K**. The carousel was the wrong format for your account size. This is a single hero image with a stronger, more provocative hook.
-
-**📅 Post time:** Tuesday, May 19, 2026 @ 9:30 AM IST
-**🖼 Image:** `hero/hero-v4.jpg` (recommended) — alternates in `hero/v1.jpg`, `v2.jpg`, `v3.jpg`
-**💬 Hashtags:** `#Claude #AI #Anthropic`
+**🖼 Image:** `hero/hero-final.jpg` — single image, 1080×1350
+**📅 Post time:** Tue May 19, 2026 @ 9:30 AM IST
+**💬 Hashtags:** `#AI #Anthropic #AISafety`
 
 ---
 
-## ▶︎ POST TEXT (copy-paste into LinkedIn caption)
+## ▶︎ POST TEXT (copy-paste)
 
 ```
-I tried to sue Anthropic.
+Anthropic blocked my chat today.
 
-Their own AI talked me out of it.
+Not for asking how to build a weapon.
+
+For asking about a vaccine.
 
 —
 
-I was researching treatments for hantavirus — a real, rodent-borne disease that causes HPS and HFRS in humans. Legitimate medical question.
+I was researching hantavirus — a real, rodent-borne disease that causes severe respiratory failure (HPS) and renal failure (HFRS). Legitimate, textbook medical question.
 
-I typed "henta virus" by mistake.
+I typed "henta virus" by mistake. One letter off.
 
-Claude (Opus 4.7) paused the chat. A typo of a real virus name had tripped a safety filter. False positive.
+Claude (Opus 4.7) hit pause. Safety filter triggered. "Chat paused" overlay. The whole song and dance.
 
-I pushed back, mildly annoyed. Claude's reply surprised me:
+The dialog Anthropic showed me admitted it themselves:
+
+"This happens occasionally to normal, safe chats — we're working on improvements."
+
+Read that line again. Their own product is telling me their filter blocks normal chats.
+
+So I pushed back. And Claude itself agreed the block was wrong:
 
 "Asking about a vaccine for hantavirus is a completely normal medical question — it shouldn't pause the chat. If it did, that's almost certainly a false positive from an automated filter, not a real policy issue."
 
-Then it gave me the medical answer it should have given the first time:
+Two things wrong with this:
 
-• No widely approved hantavirus vaccine globally
-• Hantavax is used in South Korea and China against Hantaan and Seoul strains
-• Nothing approved in the US or Europe
-• No vaccine for Sin Nombre (the American strain)
-• Prevention = rodent control + avoiding droppings/urine
+1. I was researching a real pathogen — exactly the kind of thing AI should help students, researchers, and curious humans understand. Not block.
 
-Half-joking, I asked: "Can I sue them?"
+2. A "safety" system that flags medical typos isn't safety. It's theater. And it teaches every user one lesson: don't trust the tool when it actually matters.
 
-I expected sympathy. I got this:
+Half-joking, I asked Claude if I could sue. It didn't flatter me:
 
-"Short answer: no. You agreed to Anthropic's Terms of Service. A false-positive on a paused chat — where you were offered Sonnet 4, continued, and got your answer — is not a legal injury. No damages, no breach, no case."
+"Short answer: no. You agreed to the Terms of Service. A false-positive on a paused chat is not a legal injury."
 
-"Practically — you got the information you asked for."
+Fair. But the legal bar isn't the right one.
 
-It refused to flatter me. It refused to validate the easy grievance.
+The product bar is: a state-of-the-art AI shouldn't refuse to discuss a textbook virus because someone misspells it. And companies shouldn't ship "safety" filters that they openly admit fire on normal conversations.
 
-That's the AI I want to keep using.
+Anthropic — fix your filters. The thumbs-down button is feedback theater. We need transparency on what gets flagged, why, and how often. Especially for medical, scientific, and educational queries.
 
-Three things this taught me:
+If Claude, ChatGPT, or Gemini has blocked a legitimate query for you lately, drop it in the comments. Let's see how widespread this actually is.
 
-1. Safety filters will flag typos. Send feedback, not lawyers.
-2. Good AI isn't the one that always agrees with you. It's the one that disagrees when you're wrong — even about itself.
-3. Most products would have apologized. Claude told me I was wrong. That's the higher form of respect.
-
-If you're building with AI, this is the bar:
-Accurate. Honest. Willing to push back.
-
-Not just helpful — truthful.
-
-—
-
-Ever had a legit query blocked by an AI filter? Did you fight it, report it, or move on?
-
-#Claude #AI #Anthropic
+#AI #Anthropic #AISafety
 ```
 
 ---
 
-## ▶︎ PINNED FIRST COMMENT
+## ▶︎ PINNED FIRST COMMENT (post within 30 seconds)
 
 ```
-Context for the curious: this was Opus 4.7. I left a thumbs-down with one line of feedback: "There isn't any reason to flag this chat." That one-tap thumbs-down is the fastest way to fix a false positive — far faster than complaining publicly. (Anthropic engineers actually do read those.)
+Detail for the curious — this was Opus 4.7. The "Chat paused" dialog literally says these flags happen "occasionally to normal, safe chats." Anthropic has admitted the problem in their own UI. They just haven't fixed it.
 
-What's the most recent AI moment where the model surprised you by NOT agreeing with you?
+If you've been blocked by any AI on a totally normal query in the past month — what was the query?
 ```
 
 ---
 
-## ▶︎ HERO IMAGE — WHICH ONE TO USE
-
-| File | Style | When to use |
-|---|---|---|
-| **`hero-v4.jpg`** ⭐ | Full-bleed screenshot, text overlay, movie-poster vibe | **DEFAULT — strongest scroll-stopper** |
-| `hero-v2.jpg` | Huge typographic hook + screenshot as "Exhibit A" | If you want maximum typographic impact and lean editorial |
-| `hero-v1.jpg` | Balanced — hook on top, screenshot below, small annotation | If you want a cleaner, more readable layout |
-| `hero-v3.jpg` | Pure typography, no screenshot | Skip unless you want minimalist text-only — weakest of the four |
-
----
-
-## ▶︎ UPLOAD INSTRUCTIONS
+## ▶︎ UPLOAD
 
 1. LinkedIn → **Start a post**
-2. Click the **photo/image icon**
-3. Upload **`hero-v4.jpg`**
-4. Paste the caption above
-5. Click **Post**
-6. Within 30 seconds: paste the pinned first comment
-
-That's it. No document, no carousel, no PDF.
-
----
-
-## ▶︎ WHY THIS IS DIFFERENT FROM THE PREVIOUS DRAFT
-
-| Before | Now | Reason |
-|---|---|---|
-| 9-page PDF carousel | Single hero image | Research says single-image wins for <5K accounts |
-| "Claude refused to agree with me today" | "I tried to sue Anthropic" | Stronger tension, more visceral, scroll-stopping |
-| Tasteful editorial dark slides | Movie-poster aesthetic with screenshot as the visual centerpiece | "Tasteful" doesn't stop scrolls — visual specificity does |
-| 10 hashtags first, then 3 | 3 niche hashtags (#Claude #AI #Anthropic) | Algorithm rewards body keywords > tags in 2026 |
+2. Image icon → upload **`hero-final.jpg`**
+3. Paste caption above
+4. Post
+5. Within 30 sec: paste pinned comment
